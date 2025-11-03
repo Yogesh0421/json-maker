@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JSON Maker</title>
+    <!-- <link rel="stylesheet" href="style.css" /> -->
+    <link rel="stylesheet" href="style2.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🧩 JSON Maker</h1>
+      <p>Build JSON objects and arrays like a pro.</p>
+
+      <div class="input-area">
+        <input id="keyInput" type="text" placeholder="Enter key" />
+        <select id="dataType">
+          <option value="pair">Key-Value</option>
+          <option value="array">Array</option>
+          <option value="object">Object</option>
+        </select>
+        <input id="valueInput" type="text" placeholder="Enter value" />
+        <button id="addBtn">Add</button>
+        <button id="clearInputBtn" class="clear">Clear</button>
+      </div>
+
+      <!-- Nested builder -->
+      <div id="nestedBuilder" class="hidden">
+        <h3 id="nestedTitle"></h3>
+
+        <div id="nestedInputs" class="nested-inputs">
+          <!-- Dynamic nested fields will appear here -->
+        </div>
+
+        <div class="nested-actions">
+          <input
+            id="nestedKey"
+            type="text"
+            placeholder="Enter nested key (for objects only)"
+          />
+          <input id="nestedValue" type="text" placeholder="Enter value" />
+          <button id="addNestedItem">Add Nested Item</button>
+          <button id="saveNested">Save Nested</button>
+          <button id="cancelNested" class="clear">Cancel</button>
+        </div>
+
+        <pre id="nestedPreview">{}</pre>
+      </div>
+
+      <pre id="jsonOutput">{}</pre>
+
+      <div class="actions">
+        <button id="copyBtn">Copy JSON</button>
+        <button id="downloadBtn">Download JSON</button>
+        <button id="clearBtn" class="clear">Clear All</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

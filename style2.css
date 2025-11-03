@@ -1,0 +1,167 @@
+/* ---------- General Styles ---------- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+  background-color: #1e293b;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #94a3b8;
+}
+
+/* ---------- Input Area ---------- */
+.input-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #334155;
+  color: #e2e8f0;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+select {
+  cursor: pointer;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+/* ---------- Button Colors ---------- */
+#addBtn {
+  background-color: #E4E4E4;
+  color: #2C2C2C;
+}
+
+#addBtn:hover {
+  background-color: #2563eb;
+}
+
+.clear {
+  background-color: #FFC1CC ;
+  color: #2C2C2C;
+}
+
+.clear:hover {
+  background-color: #dc2626;
+}
+
+#copyBtn, #downloadBtn {
+  background-color: #A8DADC;
+  color: #2C2C2C;
+}
+
+#copyBtn:hover, #downloadBtn:hover {
+  background-color: #059669;
+}
+
+/* ---------- JSON Output ---------- */
+pre {
+  background-color: #0f172a;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* ---------- Nested Builder ---------- */
+.hidden {
+  display: none;
+}
+
+#nestedBuilder {
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-top: 1.5rem;
+}
+
+.nested-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.nested-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 0.5rem;
+}
+
+#nestedPreview {
+  background: #0f172a;
+  padding: 0.8rem;
+  border-radius: 8px;
+  height: 150px;
+  overflow: auto;
+  font-size: 0.9rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* ---------- Utility Buttons ---------- */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 1rem;
+  justify-content: center;
+}
+
+button:focus, input:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 5px #3b82f6;
+}
+
+/* ---------- Responsive ---------- */
+@media screen and (max-width: 600px) {
+  .input-area {
+    flex-direction: column;
+  }
+
+  .nested-actions {
+    flex-direction: column;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}
